@@ -1,0 +1,2403 @@
+{
+  "source": "Light + Building 2026, Frankfurt",
+  "category": "Haus- und Gebäudeautomation",
+  "category_id": "mf_ppx_import_9791106",
+  "url": "https://light-building.messefrankfurt.com/frankfurt/de/ausstellersuche.html?categoryId=mf_ppx_import_9791106",
+  "scraped_at": "2026-03-25",
+  "total": 147,
+  "companies": [
+    {
+      "name": "1Home Solutions GmbH",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "10117",
+      "street": "Friedrichstraße 114 A",
+      "phone": "+49 162 6666650",
+      "email": "tim.konrath@1home.io",
+      "website": "https://www.1home.io/",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C31"
+      ]
+    },
+    {
+      "name": "ABB AG Busch-Jaeger",
+      "country": "Deutschland",
+      "city": "Lüdenscheid",
+      "zip": "58513",
+      "street": "Freisenbergstr. 2",
+      "phone": "+49 2351 9561600",
+      "email": "info.bje@de.abb.com",
+      "website": "www.busch-jaeger.de",
+      "halls": [
+        "12.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "12.0/B51",
+        "12.0/E51",
+        "12.0/F51",
+        "GAL.1/D04"
+      ]
+    },
+    {
+      "name": "ABB AG STOTZ-KONTAKT",
+      "country": "Deutschland",
+      "city": "Heidelberg",
+      "zip": "69123",
+      "street": "Eppelheimer Str. 82",
+      "phone": "+49 621 3813000",
+      "email": "elektrifizierung@de.abb.com",
+      "website": "https://new.abb.com/low-voltage/de",
+      "halls": [
+        "11.0",
+        "12.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "11.0/B19",
+        "12.0/B51",
+        "12.0/E51",
+        "GAL.1/D04"
+      ]
+    },
+    {
+      "name": "ABN GmbH",
+      "country": "Deutschland",
+      "city": "Neuenstadt am Kocher",
+      "zip": "74196",
+      "street": "Daimlerstr. 10-12",
+      "phone": "+49 7139 940",
+      "email": "de-abn-zentrale@se.com",
+      "website": "www.abn-electro.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D56"
+      ]
+    },
+    {
+      "name": "Acolyte",
+      "country": "Niederlande",
+      "city": "Weesp",
+      "zip": "1382 JK",
+      "street": "Hogeweyselaan 119",
+      "phone": "+31 346 235 000",
+      "email": "marketing@genledbrands.com",
+      "website": "acolyteled.com",
+      "halls": [
+        "4.1"
+      ],
+      "stands": [
+        "4.1/C30"
+      ]
+    },
+    {
+      "name": "AIRZONE",
+      "country": "Spanien",
+      "city": "Campanillas",
+      "zip": "29590",
+      "street": "C/ Marie Curie 21 Parque Tecnológico de Andalucía",
+      "phone": "+33 7 45 17 60 27",
+      "email": "marketing@airzonecontrol.com",
+      "website": "www.airzonecontrol.com",
+      "halls": [
+        "11.0",
+        "12.0"
+      ],
+      "stands": [
+        "11.0/B03",
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Ajax Systems",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "13347",
+      "street": "Gerichtstraße 51",
+      "phone": "",
+      "email": "",
+      "website": "ajax.systems",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C69"
+      ]
+    },
+    {
+      "name": "AKUBELA CO., LTD.",
+      "country": "China",
+      "city": "Xiamen Fujian",
+      "zip": "361009",
+      "street": "10/F, No. 56 Guanri Road, Software Park II",
+      "phone": "+86 592 596 8289",
+      "email": "sales@akubela.com",
+      "website": "www.akubela.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Albrecht Jung GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Schalksmühle",
+      "zip": "58579",
+      "street": "Volmestr. 1",
+      "phone": "+49 2355 8060",
+      "email": "kundencenter@jung.de",
+      "website": "www.jung.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/B56"
+      ]
+    },
+    {
+      "name": "Allorado BV",
+      "country": "Belgien",
+      "city": "Tervuren",
+      "zip": "3080",
+      "street": "Grootveldlaan 7",
+      "phone": "",
+      "email": "sales@allorado.io",
+      "website": "allorado.io",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/C79"
+      ]
+    },
+    {
+      "name": "Aqara LLC (Lumi United Technology Co., Ltd)",
+      "country": "China",
+      "city": "Shenzhen Guangdong",
+      "zip": "518071",
+      "street": "Building 1, Chongwen Park Nanshan iPark, Liuxian Avenue, Nanshan District",
+      "phone": "+86 755 8659 1090",
+      "email": "sebastian-a2145@aqara.com",
+      "website": "www.aqara.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A50"
+      ]
+    },
+    {
+      "name": "Aqua-Scope Technologies OU",
+      "country": "Estland",
+      "city": "Tallinn",
+      "zip": "10141",
+      "street": "Sakala tn 7-2",
+      "phone": "+49 15678 391608",
+      "email": "info@aqua-scope.com",
+      "website": "https://www.aqua-scope.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D09"
+      ]
+    },
+    {
+      "name": "ARCUS Electronic Design Services GmbH",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "10247",
+      "street": "Rigaer Str. 88",
+      "phone": "+49 30 25933913",
+      "email": "info@arcus-eds.de",
+      "website": "www.arcus-eds.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C60"
+      ]
+    },
+    {
+      "name": "ASSA ABLOY Sicherheitstechnik GmbH",
+      "country": "Deutschland",
+      "city": "Albstadt",
+      "zip": "72458",
+      "street": "Bildstockstr. 20",
+      "phone": "+49 7431 123",
+      "email": "albstadt@assaabloy.com",
+      "website": "www.assaabloy.com/de",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/E80"
+      ]
+    },
+    {
+      "name": "Atios AG",
+      "country": "Schweiz",
+      "city": "Seedorf",
+      "zip": "6462",
+      "street": "Obere Postmatte 19",
+      "phone": "",
+      "email": "",
+      "website": "",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/C75"
+      ]
+    },
+    {
+      "name": "AVE S.p.A.",
+      "country": "Italien",
+      "city": "Rezzato",
+      "zip": "25086",
+      "street": "Via Mazzini 75",
+      "phone": "+39 030 24981",
+      "email": "export@ave.it",
+      "website": "www.ave.it",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C51"
+      ]
+    },
+    {
+      "name": "Avelon Deutschland GmbH",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "12489",
+      "street": "Gebäude 20a Am Studio 20",
+      "phone": "+49 160 94420240",
+      "email": "sales-de@avelon.com",
+      "website": "https://avelon.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10C"
+      ]
+    },
+    {
+      "name": "AYPRO Technology",
+      "country": "Türkei",
+      "city": "Antalya",
+      "zip": "07050",
+      "street": "Hizir Reis Caddesi No: 7B Muratpasa",
+      "phone": "+90 850 302 4777",
+      "email": "info@aypro.com",
+      "website": "www.aypro.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "B.E.G. Brück Electronic GmbH",
+      "country": "Deutschland",
+      "city": "Lindlar",
+      "zip": "51789",
+      "street": "Gerberstr. 33",
+      "phone": "+49 2266 901210",
+      "email": "vertrieb@beg.de",
+      "website": "www.beg-luxomat.com",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/B66"
+      ]
+    },
+    {
+      "name": "BACnet Interest Group Europe e.V.",
+      "country": "Deutschland",
+      "city": "Aachen",
+      "zip": "52066",
+      "street": "Burtscheider Markt 24",
+      "phone": "+49 241 88970124",
+      "email": "info@big-eu.org",
+      "website": "www.big-eu.org",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10B"
+      ]
+    },
+    {
+      "name": "Basalte",
+      "country": "Belgien",
+      "city": "Merelbeke",
+      "zip": "9820",
+      "street": "Fraterstraat 37B",
+      "phone": "+32 9 385 78 38",
+      "email": "info@basalte.be",
+      "website": "www.basalte.be",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C06",
+        "11.1/C07"
+      ]
+    },
+    {
+      "name": "Battery-Kutter GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Norderstedt",
+      "zip": "22851",
+      "street": "Robert-Koch-Str. 19a",
+      "phone": "+49 40 4011610",
+      "email": "jvkapherr@battery-kutter.de",
+      "website": "www.battery-kutter.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C43"
+      ]
+    },
+    {
+      "name": "Beckhoff Automation GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Verl",
+      "zip": "33415",
+      "street": "Hülshorstweg 20",
+      "phone": "+49 5246 9630",
+      "email": "info@beckhoff.de",
+      "website": "",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/C56"
+      ]
+    },
+    {
+      "name": "bGrid B.V.",
+      "country": "Niederlande",
+      "city": "Amsterdam",
+      "zip": "1018TX",
+      "street": "Rhijnspoorplein 10",
+      "phone": "+31 6 13243815",
+      "email": "wouter.kok@bgrid.com",
+      "website": "www.bgrid.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/E36"
+      ]
+    },
+    {
+      "name": "Blumotix S.r.l.",
+      "country": "Italien",
+      "city": "Lugo",
+      "zip": "48022",
+      "street": "via Bedazzo 2",
+      "phone": "+39 0545 189 5254",
+      "email": "zambelli@blumotix.it",
+      "website": "blumotix.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/B87"
+      ]
+    },
+    {
+      "name": "Can'nX",
+      "country": "Frankreich",
+      "city": "Saint Laurent Du Var",
+      "zip": "06700",
+      "street": "1178 Route du Bord de Mer",
+      "phone": "+33 7 80 71 68 27",
+      "email": "contact@can-nx.com",
+      "website": "www.can-nx.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Cascoda Ltd.",
+      "country": "Grossbritannien und Nordirland",
+      "city": "Southampton",
+      "zip": "SO14 3LP",
+      "street": "Threefield House, Threefield Lane",
+      "phone": "+44 23 8063 8111",
+      "email": "info@cascoda.com",
+      "website": "www.cascoda.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Changxing Smart Technology (Shenzhen) Co., Ltd.",
+      "country": "China",
+      "city": "Shenzhen Guangdong",
+      "zip": "518117",
+      "street": "3rd Floor, Building 1, No. 11 Jiale Street, Zhongxin Community, Pingdi Sub-District, Longgang District",
+      "phone": "+86 156 2532 1286",
+      "email": "shanghaiguibang@126.com",
+      "website": "https://www.cxznsz.cn/en/",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Citygrow Energy Systems Limited",
+      "country": "Hongkong",
+      "city": "Tsuen Wan, New Territories",
+      "zip": "",
+      "street": "Room 20, Block A, 14/F., Hi-Tech Industrial Centre, 5-12 Pak Tin Par Street",
+      "phone": "+852 2611 4863",
+      "email": "sales@citygrowsys.com",
+      "website": "citygrowsys.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A71"
+      ]
+    },
+    {
+      "name": "ComfortClick d.o.o.",
+      "country": "Slowenien",
+      "city": "Ljubljana",
+      "zip": "1000",
+      "street": "Meskova ulica 4",
+      "phone": "+386 1 510 15 60",
+      "email": "luka.persic@comfortclick.com",
+      "website": "www.comfortclick.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Control4",
+      "country": "Grossbritannien und Nordirland",
+      "city": "York",
+      "zip": "YO61 1ET",
+      "street": "Green Park Business Centre Unit 3 Sutton-on-the-Forest",
+      "phone": "",
+      "email": "intlmarketing@adiglobal.com",
+      "website": "https://www.control4.com/",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "CONTROLtronic GmbH",
+      "country": "Deutschland",
+      "city": "München",
+      "zip": "80992",
+      "street": "Schragenhofstr. 35",
+      "phone": "+49 89 7455660",
+      "email": "info@controltronic.com",
+      "website": "www.controltronic.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C84"
+      ]
+    },
+    {
+      "name": "Core Bina Otomasyon Teknolojileri Sanayi ve Ticaret Limited Sirketi",
+      "country": "Türkei",
+      "city": "Izmir",
+      "zip": "35410",
+      "street": "Fatih Mahallesi Ege Caddesi No: 42-5 Gaziemir",
+      "phone": "+90 850 460 0770",
+      "email": "info@core.com.tr",
+      "website": "www.core.com.tr",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D30"
+      ]
+    },
+    {
+      "name": "Crestron Europe BV",
+      "country": "Belgien",
+      "city": "Mechelen",
+      "zip": "2800",
+      "street": "Stephensonstraat 20/1",
+      "phone": "",
+      "email": "inquiries@crestron.com",
+      "website": "www.crestron.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/E08"
+      ]
+    },
+    {
+      "name": "Danfoss GmbH Geschäftsbereiche Climate Solutions und Drives",
+      "country": "Deutschland",
+      "city": "Offenbach am Main",
+      "zip": "63067",
+      "street": "Nordring 144",
+      "phone": "+49 8088 5400",
+      "email": "cs@danfoss.com",
+      "website": "www.danfoss.de",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/A03"
+      ]
+    },
+    {
+      "name": "DEUTA Controls GmbH",
+      "country": "Deutschland",
+      "city": "Hille",
+      "zip": "32479",
+      "street": "Hauptstr. 76",
+      "phone": "+49 5734 5146610",
+      "email": "info@deuta-controls.de",
+      "website": "www.deuta-controls.net",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10K"
+      ]
+    },
+    {
+      "name": "DIVUS GmbH",
+      "country": "Italien",
+      "city": "Appiano sulla Strada del Vino",
+      "zip": "39057",
+      "street": "Via Pillhof 51",
+      "phone": "+39 0471 633662",
+      "email": "info@divus.eu",
+      "website": "www.divus.eu",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Dobnel",
+      "country": "Polen",
+      "city": "Gdańsk",
+      "zip": "80-175",
+      "street": "Ul. Jabłoniowa 20/210",
+      "phone": "",
+      "email": "info@dobnel.com",
+      "website": "www.dobnel.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "EAE Technology",
+      "country": "Türkei",
+      "city": "Basaksehir /Istanbul",
+      "zip": "34490",
+      "street": "İkitelli O.S.B. Mh. Eski Turgut Özal Cd. No: 20",
+      "phone": "+90 534 598 05 20",
+      "email": "ozge.goresim@eaegroup.com",
+      "website": "www.eaetechnology.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D24"
+      ]
+    },
+    {
+      "name": "Eelectron Spa",
+      "country": "Italien",
+      "city": "Legnano",
+      "zip": "20025",
+      "street": "Claudio Monteverdi 6",
+      "phone": "+39 0331 500802",
+      "email": "info@eelectron.com",
+      "website": "www.eelectron.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C20"
+      ]
+    },
+    {
+      "name": "Ekinex S.p.A.",
+      "country": "Italien",
+      "city": "Vaprio D'Agogna",
+      "zip": "28010",
+      "street": "Via Novara 37",
+      "phone": "+39 0321 182 8980",
+      "email": "marketing@ekinex.com",
+      "website": "www.ekinex.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C50"
+      ]
+    },
+    {
+      "name": "Elsner Elektronik GmbH",
+      "country": "Deutschland",
+      "city": "Ostelsheim",
+      "zip": "75395",
+      "street": "Sohlengrund 16",
+      "phone": "+49 7033 309450",
+      "email": "info@elsner-elektronik.de",
+      "website": "www.elsner-elektronik.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C11"
+      ]
+    },
+    {
+      "name": "ELTAKO GmbH",
+      "country": "Deutschland",
+      "city": "Fellbach",
+      "zip": "70736",
+      "street": "Hofener Str. 54",
+      "phone": "+49 711 94350000",
+      "email": "info@eltako.com",
+      "website": "www.eltako.com",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/E39"
+      ]
+    },
+    {
+      "name": "EmCom Technology Inc.",
+      "country": "Taiwan",
+      "city": "Taipei",
+      "zip": "10488",
+      "street": "7F., No. 219, Sec. 3 Nanking E. Rd. Zhongshan Dist.",
+      "phone": "+886 2 2717 7766",
+      "email": "sales@emcom.com.tw",
+      "website": "www.emcom.com.tw",
+      "halls": [
+        "8.0",
+        "9.0"
+      ],
+      "stands": [
+        "8.0/D80C",
+        "9.0/B05"
+      ]
+    },
+    {
+      "name": "Enertex Bayern GmbH",
+      "country": "Deutschland",
+      "city": "Forchheim",
+      "zip": "91301",
+      "street": "Ebermannstädter Str. 8",
+      "phone": "+49 9191 733950",
+      "email": "info@enertex.de",
+      "website": "www.enertex.de",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/F76"
+      ]
+    },
+    {
+      "name": "Enervon Teknoloji Elektronik Sanayi Ticaret Anonim Sirketi",
+      "country": "Türkei",
+      "city": "Istanbul",
+      "zip": "34771",
+      "street": "Fatih Sultan Mehmet Mahallesi Poligon Caddesi Buyaka Kule 3, Kat 3 Daire 21",
+      "phone": "+90 216 759 00 52",
+      "email": "info@enervon.com.tr",
+      "website": "www.enervon.com.tr",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "EnOcean GmbH",
+      "country": "Deutschland",
+      "city": "Oberhaching",
+      "zip": "82041",
+      "street": "Kolpingring 18a",
+      "phone": "+49 89 67346890",
+      "email": "info@enocean.com",
+      "website": "www.enocean.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10A"
+      ]
+    },
+    {
+      "name": "eQ-3 AG",
+      "country": "Deutschland",
+      "city": "Leer (Ostfriesland)",
+      "zip": "26789",
+      "street": "Maiburger Straße 29",
+      "phone": "+49 491 6008600",
+      "email": "info@eq-3.de",
+      "website": "www.eQ-3.de",
+      "halls": [
+        "12.1",
+        "GAL.1"
+      ],
+      "stands": [
+        "12.1/E21",
+        "GAL.1/D10"
+      ]
+    },
+    {
+      "name": "evon GmbH",
+      "country": "Österreich",
+      "city": "St. Ruprecht",
+      "zip": "8181",
+      "street": "Wollsdorf 154",
+      "phone": "+43 3178 21800",
+      "email": "office@evon-automation.com",
+      "website": "evon-automation.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10H"
+      ]
+    },
+    {
+      "name": "Flextron AG",
+      "country": "Schweiz",
+      "city": "Tagelswangen",
+      "zip": "8317",
+      "street": "Lindauerstrasse 15",
+      "phone": "+41 52 347 29 50",
+      "email": "info@flextron.ch",
+      "website": "www.flextron.ch",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10E"
+      ]
+    },
+    {
+      "name": "FRITZ!",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "10559",
+      "street": "Alt-Moabit 95",
+      "phone": "+49 30 399760",
+      "email": "info@fritz.com",
+      "website": "about.fritz.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/E60"
+      ]
+    },
+    {
+      "name": "GEZE GmbH",
+      "country": "Deutschland",
+      "city": "Leonberg",
+      "zip": "71229",
+      "street": "Reinhold-Vöster-Str. 21 - 29",
+      "phone": "+49 7152 2030",
+      "email": "vertrieb.services.de@geze.com",
+      "website": "www.geze.com",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/A01"
+      ]
+    },
+    {
+      "name": "Gira Giersiepen GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Radevormwald",
+      "zip": "42477",
+      "street": "Dahlienstr. 12",
+      "phone": "",
+      "email": "info@gira.de",
+      "website": "www.partner.gira.de",
+      "halls": [
+        "11.1",
+        "GAL.1"
+      ],
+      "stands": [
+        "11.1/B16",
+        "GAL.1/A01"
+      ]
+    },
+    {
+      "name": "green2heat Vertriebsgesellschaft für Flächenheizsysteme mbH",
+      "country": "Deutschland",
+      "city": "Bochum",
+      "zip": "44795",
+      "street": "Rombacher Hütte 18",
+      "phone": "+49 234 30750058",
+      "email": "verwaltung@g2h.li",
+      "website": "www.g2h.li",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D41"
+      ]
+    },
+    {
+      "name": "GRUNDFOS GmbH",
+      "country": "Deutschland",
+      "city": "Erkrath",
+      "zip": "40699",
+      "street": "Schlüterstr. 33",
+      "phone": "+49 211 929690",
+      "email": "infoservice@grundfos.com",
+      "website": "www.grundfos.de",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/B06"
+      ]
+    },
+    {
+      "name": "Grässlin Zeitschalttechnik GmbH",
+      "country": "Deutschland",
+      "city": "St. Georgen im Schwarzwald",
+      "zip": "78112",
+      "street": "Leopoldstr. 1",
+      "phone": "+49 7724 9330",
+      "email": "info@graesslin.de",
+      "website": "www.graesslin.de",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B81"
+      ]
+    },
+    {
+      "name": "GST Elektronik A.S. (Inohom)",
+      "country": "Türkei",
+      "city": "Usak",
+      "zip": "64200",
+      "street": "Kemalöz Mahallesi. 8, Bilgi Sokak No: 4/A, Merkez",
+      "phone": "+90 850 811 8283",
+      "email": "info@inohom.com",
+      "website": "https://www.inohom.com/",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B68"
+      ]
+    },
+    {
+      "name": "Guangzhou MCOHome Technology Co., Ltd.",
+      "country": "China",
+      "city": "Guangzhou Guangdong",
+      "zip": "511400",
+      "street": "Tianan Headquarter Center, Room 1504-1505, Bldg. No. 23, No. 555 Panyu Avenue North, DongHuan",
+      "phone": "+86 135 3898 9140",
+      "email": "support@mcohome.com",
+      "website": "www.mcohome.com",
+      "halls": [
+        "10.2"
+      ],
+      "stands": [
+        "10.2/D61G"
+      ]
+    },
+    {
+      "name": "Guangzhou SeaWin Electrical Technologies Co., Ltd.",
+      "country": "China",
+      "city": "Guangzhou, Guangdong",
+      "zip": "510663",
+      "street": "9F, Building 5, No. 68 Nanxiang 1st Road, Huangpu District",
+      "phone": "+86 20 8218 9121",
+      "email": "",
+      "website": "www.seawin5.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Günther Spelsberg GmbH + Co. KG",
+      "country": "Deutschland",
+      "city": "Schalksmühle",
+      "zip": "58579",
+      "street": "Im Gewerbepark 1",
+      "phone": "+49 2355 8920",
+      "email": "info@spelsberg.de",
+      "website": "www.spelsberg.de",
+      "halls": [
+        "12.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "12.0/E91",
+        "GAL.1/B13"
+      ]
+    },
+    {
+      "name": "Hager Vertriebsgesellschaft mbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Blieskastel",
+      "zip": "66440",
+      "street": "Zum Gunterstal",
+      "phone": "+49 6842 9450",
+      "email": "info@hager.de",
+      "website": "www.hager.de",
+      "halls": [
+        "12.1",
+        "GAL.1"
+      ],
+      "stands": [
+        "12.1/B50",
+        "12.1/B51",
+        "GAL.1/C01"
+      ]
+    },
+    {
+      "name": "Hangzhou BroadLink Technology Co., Ltd.",
+      "country": "China",
+      "city": "Hangzhou",
+      "zip": "310052",
+      "street": "Building C, Hangzhou AI Industrial Park, No. 57 Jiang'er Rd. Binjiang",
+      "phone": "+86 187 6712 8322",
+      "email": "intl@ibroadlink.com",
+      "website": "www.ibroadlink.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B29"
+      ]
+    },
+    {
+      "name": "Helios Ventilatoren GmbH + Co. KG",
+      "country": "Deutschland",
+      "city": "Villingen-Schwenningen",
+      "zip": "78056",
+      "street": "Lupfenstr. 8",
+      "phone": "+49 7720 6060",
+      "email": "info@heliosventilatoren.de",
+      "website": "www.heliosventilatoren.de",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/B80"
+      ]
+    },
+    {
+      "name": "HERMOS AG",
+      "country": "Deutschland",
+      "city": "Mistelgau",
+      "zip": "95490",
+      "street": "Gartenstr. 19",
+      "phone": "+49 9279 9910",
+      "email": "info@hermos.com",
+      "website": "www.hermos.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C41"
+      ]
+    },
+    {
+      "name": "HMS Industrial Networks SLU",
+      "country": "Spanien",
+      "city": "Igualada, Barcelona",
+      "zip": "08700",
+      "street": "Carrer de Milà i Fontanals 7",
+      "phone": "+34 938 04 71 34",
+      "email": "ba_Sales@hms-networks.com",
+      "website": "https://www.hms-networks.com/intesis",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "HOSCH Gebäudeautomation Neue Systeme GmbH",
+      "country": "Deutschland",
+      "city": "Teltow",
+      "zip": "14513",
+      "street": "Rheinstr. 9",
+      "phone": "",
+      "email": "",
+      "website": "www.hosch-ga.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10G"
+      ]
+    },
+    {
+      "name": "Hugo Müller GmbH & Co KG",
+      "country": "Deutschland",
+      "city": "Villingen-Schwenningen",
+      "zip": "78054",
+      "street": "Karlstraße 90",
+      "phone": "+49 7720 80836",
+      "email": "info@hugo-mueller.de",
+      "website": "www.hugo-mueller.de",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/E70"
+      ]
+    },
+    {
+      "name": "ICONAG - Leittechnik GmbH",
+      "country": "Deutschland",
+      "city": "Idar-Oberstein",
+      "zip": "55743",
+      "street": "Hauptstraße 189",
+      "phone": "+49 6781 562340",
+      "email": "info@iconag.com",
+      "website": "www.iconag.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C20"
+      ]
+    },
+    {
+      "name": "IDDERO",
+      "country": "Spanien",
+      "city": "Malaga",
+      "zip": "29590",
+      "street": "Av. Juan Lopez Penalver 21, Parque Tecnologico de Andalucia",
+      "phone": "+34 952 02 04 23",
+      "email": "iddero@iddero.com",
+      "website": "www.iddero.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D07"
+      ]
+    },
+    {
+      "name": "ILEVIA S.r.l.",
+      "country": "Italien",
+      "city": "Bassano Del Grappa",
+      "zip": "36061",
+      "street": "Via Quartiere Prè 45",
+      "phone": "+39 0424 480034",
+      "email": "info@ilevia.com",
+      "website": "www.ilevia.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C02"
+      ]
+    },
+    {
+      "name": "immersight GmbH",
+      "country": "Deutschland",
+      "city": "Ulm",
+      "zip": "89073",
+      "street": "Syrlinstr. 38",
+      "phone": "+49 731 280657430",
+      "email": "info@immersight.de",
+      "website": "www.immersight.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A38"
+      ]
+    },
+    {
+      "name": "Insta GmbH",
+      "country": "Deutschland",
+      "city": "Lüdenscheid",
+      "zip": "58509",
+      "street": "Hohe Steinert 10",
+      "phone": "+49 2351 9360",
+      "email": "info@insta.de",
+      "website": "www.insta.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B20"
+      ]
+    },
+    {
+      "name": "IPAS GmbH",
+      "country": "Deutschland",
+      "city": "Duisburg",
+      "zip": "47167",
+      "street": "Hölscherstr. 27",
+      "phone": "+49 203 378670",
+      "email": "support@ipas-products.com",
+      "website": "www.ipas-products.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B60"
+      ]
+    },
+    {
+      "name": "ise Individuelle Software und Elektronik GmbH",
+      "country": "Deutschland",
+      "city": "Oldenburg",
+      "zip": "26122",
+      "street": "Osterstr. 15",
+      "phone": "+49 441 6800611",
+      "email": "vertrieb@ise.de",
+      "website": "https://www.ise.de/",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/B29"
+      ]
+    },
+    {
+      "name": "ISSENDORFF KG",
+      "country": "Deutschland",
+      "city": "Laatzen",
+      "zip": "30880",
+      "street": "Magdeburger Str. 3 Rethen",
+      "phone": "+49 9985 22",
+      "email": "info-de@lcn.de",
+      "website": "www.lcn.eu",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/E10"
+      ]
+    },
+    {
+      "name": "IT Gesellschaft für Informationstechnik mbH",
+      "country": "Deutschland",
+      "city": "Kalchreuth",
+      "zip": "90562",
+      "street": "An der Kaufleite 12",
+      "phone": "+49 911 5183490",
+      "email": "info@it-gmbh.de",
+      "website": "www.it-gmbh.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C02"
+      ]
+    },
+    {
+      "name": "Janitza electronics GmbH",
+      "country": "Deutschland",
+      "city": "Lahnau",
+      "zip": "35633",
+      "street": "Vor dem Polstück 6",
+      "phone": "+49 6441 96420",
+      "email": "info@janitza.de",
+      "website": "",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/B75"
+      ]
+    },
+    {
+      "name": "Jola Spezialschalter GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Lambrecht",
+      "zip": "67466",
+      "street": "Klostergartenstr. 11",
+      "phone": "+49 6325 18801",
+      "email": "kontakt@jola-info.de",
+      "website": "www.jola-info.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A17"
+      ]
+    },
+    {
+      "name": "Jyh Eng Technology Co., Ltd.",
+      "country": "Taiwan",
+      "city": "New Taipei City",
+      "zip": "247020",
+      "street": "5F., No. 50 Lane 1, Sec. 2, Guodao Rd. Lujhou Dist.",
+      "phone": "+886 2 2984 5228",
+      "email": "sales@jyheng.com.tw",
+      "website": "www.je-net.com.tw",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B40"
+      ]
+    },
+    {
+      "name": "KNX Association cvba",
+      "country": "Belgien",
+      "city": "Machelen",
+      "zip": "1831",
+      "street": "De Kleetlaan 5 B 11",
+      "phone": "+32 2 775 85 90",
+      "email": "",
+      "website": "www.knx.org",
+      "halls": [
+        "11.1",
+        "12.0"
+      ],
+      "stands": [
+        "11.1/C92",
+        "12.0/B91",
+        "12.0/C85"
+      ]
+    },
+    {
+      "name": "KNX Deutschland e.V.",
+      "country": "Deutschland",
+      "city": "Frankfurt am Main",
+      "zip": "60325",
+      "street": "Mendelssohnstraße 87",
+      "phone": "+49 69 25729740",
+      "email": "info@knx.de",
+      "website": "www.knx.de",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/B19"
+      ]
+    },
+    {
+      "name": "Legrand GmbH",
+      "country": "Deutschland",
+      "city": "Soest",
+      "zip": "59494",
+      "street": "Am Silberg 14",
+      "phone": "+49 2921 1040",
+      "email": "info.service@legrand.de",
+      "website": "www.legrand.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/A86",
+        "11.1/A93",
+        "11.1/B86"
+      ]
+    },
+    {
+      "name": "Linergy S.r.l.",
+      "country": "Italien",
+      "city": "Grottammare (AP)",
+      "zip": "63066",
+      "street": "Via California 21",
+      "phone": "+39 0735 5974",
+      "email": "info@linergy.it",
+      "website": "www.linergy.it",
+      "halls": [
+        "4.1"
+      ],
+      "stands": [
+        "4.1/A60"
+      ]
+    },
+    {
+      "name": "Lingg & Janke OHG",
+      "country": "Deutschland",
+      "city": "Radolfzell am Bodensee",
+      "zip": "78315",
+      "street": "Zeppelinstr. 30",
+      "phone": "+49 7732 9455750",
+      "email": "info@lingg-janke.de",
+      "website": "www.lingg-janke.de",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/D80"
+      ]
+    },
+    {
+      "name": "logiccloud AG",
+      "country": "Deutschland",
+      "city": "Buchen",
+      "zip": "74722",
+      "street": "Carl-Benz-Str. 7",
+      "phone": "",
+      "email": "info@logiccloud.de",
+      "website": "www.logiccloud.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D26"
+      ]
+    },
+    {
+      "name": "LOY TEC electronics GmbH",
+      "country": "Österreich",
+      "city": "Wien",
+      "zip": "1170",
+      "street": "Blumengasse 35",
+      "phone": "+43 1 40208050",
+      "email": "sales@loytec.com",
+      "website": "www.loytec.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C10"
+      ]
+    },
+    {
+      "name": "LST-Deutschland GmbH",
+      "country": "Deutschland",
+      "city": "Pockau-Lengefeld / Pockau",
+      "zip": "09509",
+      "street": "Feldstraße 18a",
+      "phone": "+49 37367 3180",
+      "email": "office@laborstrauss.de",
+      "website": "www.laborstrauss.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B71"
+      ]
+    },
+    {
+      "name": "Lux Tech Teknoloji Sanayi Ticaret Limited Sirketi",
+      "country": "Türkei",
+      "city": "lstanbul",
+      "zip": "34779",
+      "street": "Ferhatpasa Mah. Yeditepe Cad. No: 81",
+      "phone": "+90 530 125 20 53",
+      "email": "c.sismanoglu@iluxusdesign.com",
+      "website": "https://www.iluxusdesign.com/",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "MBS GmbH",
+      "country": "Deutschland",
+      "city": "Krefeld",
+      "zip": "47809",
+      "street": "Römerstr. 15",
+      "phone": "+49 2151 72940",
+      "email": "info@mbs-solutions.de",
+      "website": "www.mbs-solutions.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D26"
+      ]
+    },
+    {
+      "name": "MCLIMATE AD",
+      "country": "Bulgarien",
+      "city": "Sofia",
+      "zip": "1784",
+      "street": "Blvd. Tsarigradsko Shose 111 Zh",
+      "phone": "+359 98 003 1010",
+      "email": "sales@mclimate.eu",
+      "website": "mclimate.eu",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A32"
+      ]
+    },
+    {
+      "name": "MDT technologies GmbH",
+      "country": "Deutschland",
+      "city": "Engelskirchen",
+      "zip": "51766",
+      "street": "Papiermühle 1",
+      "phone": "+49 2263 880",
+      "email": "knx@mdt.de",
+      "website": "www.mdt.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C30"
+      ]
+    },
+    {
+      "name": "MEAN WELL Europe N.V.",
+      "country": "Niederlande",
+      "city": "Amstelveen",
+      "zip": "1185 XT",
+      "street": "Langs de Werf 8",
+      "phone": "+31 20 758 6000",
+      "email": "info@meanwell.com",
+      "website": "www.meanwell.eu",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "METZ CONNECT GmbH",
+      "country": "Deutschland",
+      "city": "Blumberg",
+      "zip": "78176",
+      "street": "Im Tal 2",
+      "phone": "+49 7702 5330",
+      "email": "info@metz-connect.com",
+      "website": "www.metz-connect.com",
+      "halls": [
+        "11.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "11.0/C55",
+        "GAL.1/A07"
+      ]
+    },
+    {
+      "name": "MIDAM a.s.",
+      "country": "Tschechische Republik",
+      "city": "Hradec Králové",
+      "zip": "500 04",
+      "street": "Pálenecká 158 /58Z",
+      "phone": "+420 608 239 849",
+      "email": "info@midam.cz",
+      "website": "www.midam.cz",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D36"
+      ]
+    },
+    {
+      "name": "NETxAutomation Software GmbH",
+      "country": "Österreich",
+      "city": "Wels",
+      "zip": "4600",
+      "street": "Maria-Theresia-Str. 41",
+      "phone": "+43 7242 252900",
+      "email": "office@netxautomation.com",
+      "website": "www.netxautomation.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/C60"
+      ]
+    },
+    {
+      "name": "NodOn SAS",
+      "country": "Frankreich",
+      "city": "Saint-Cyr-en-Val",
+      "zip": "45590",
+      "street": "121 Rue Des Hetres",
+      "phone": "+34 639 15 23 70",
+      "email": "philippe@nodon.fr",
+      "website": "https://nodon.fr/en",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D09"
+      ]
+    },
+    {
+      "name": "Nordic Semiconductor ASA",
+      "country": "Norwegen",
+      "city": "Trondheim",
+      "zip": "7052",
+      "street": "Otto Nielsens veg 12",
+      "phone": "",
+      "email": "",
+      "website": "www.nordicsemi.com",
+      "halls": [
+        "8.0"
+      ],
+      "stands": [
+        "8.0/G50"
+      ]
+    },
+    {
+      "name": "NXP Semiconductors Germany GmbH",
+      "country": "Deutschland",
+      "city": "Hamburg",
+      "zip": "22529",
+      "street": "Beiersdorfstr. 12",
+      "phone": "",
+      "email": "nxp.empfang@nxp.com",
+      "website": "www.nxp.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "onework GmbH",
+      "country": "Deutschland",
+      "city": "Kiel",
+      "zip": "24118",
+      "street": "Koboldstr. 4",
+      "phone": "+49 431 55681168",
+      "email": "d.fritz@onework.de",
+      "website": "www.onework.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C80"
+      ]
+    },
+    {
+      "name": "Optimus Solutions Teknoloji Uretim Sanayi Ticaret Anonim Sirketi",
+      "country": "Türkei",
+      "city": "Istanbul",
+      "zip": "34785",
+      "street": "Emek Mah. Sancaktepe Ordu Cad. 4",
+      "phone": "+90 216 444 11 05",
+      "email": "melis.ustun@optimusst.com",
+      "website": "www.optimusst.com",
+      "halls": [
+        "9.0",
+        "12.0"
+      ],
+      "stands": [
+        "9.0/C75",
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "PEAKnx GmbH",
+      "country": "Deutschland",
+      "city": "Darmstadt",
+      "zip": "64293",
+      "street": "Leydheckerstr. 10",
+      "phone": "",
+      "email": "info@peaknx.com",
+      "website": "www.peaknx.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D18"
+      ]
+    },
+    {
+      "name": "Perinet GmbH",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "12489",
+      "street": "Rudower Chaussee 29",
+      "phone": "+49 30 863206700",
+      "email": "sales@perinet.io",
+      "website": "www.perinet.io",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D25"
+      ]
+    },
+    {
+      "name": "Phoenix Contact GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Blomberg",
+      "zip": "32825",
+      "street": "Flachsmarktstr. 8",
+      "phone": "+49 5235 300",
+      "email": "info@phoenixcontact.com",
+      "website": "www.phoenixcontact.com",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/D74"
+      ]
+    },
+    {
+      "name": "Polymer Optics Ltd",
+      "country": "Grossbritannien und Nordirland",
+      "city": "Coventry",
+      "zip": "CV8 3FZ",
+      "street": "Rugby Road The Hall, Priory Hill Wolston",
+      "phone": "+44 24 7693 7394",
+      "email": "light.building2026@polymer-optics.co.uk",
+      "website": "www.polymer-optics.co.uk",
+      "halls": [
+        "8.0"
+      ],
+      "stands": [
+        "8.0/D25"
+      ]
+    },
+    {
+      "name": "Prima sistemi d.o.o.",
+      "country": "Slowenien",
+      "city": "Kranj",
+      "zip": "4000",
+      "street": "Bleiweisova cesta 30",
+      "phone": "+386 599 40259",
+      "email": "david.pancur@primasystems.si",
+      "website": "https://primasystems.eu/",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A75"
+      ]
+    },
+    {
+      "name": "Priva Building Intelligence GmbH",
+      "country": "Deutschland",
+      "city": "Tönisvorst",
+      "zip": "47918",
+      "street": "Tackweg 35",
+      "phone": "+49 2151 650590",
+      "email": "sales.building@priva.nl",
+      "website": "www.priva.com",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/D24"
+      ]
+    },
+    {
+      "name": "ProKNX SAS",
+      "country": "Frankreich",
+      "city": "Valbonne",
+      "zip": "06560",
+      "street": "2229 Route de Cretes, B'CoWorker",
+      "phone": "+33 7 78 05 97 64",
+      "email": "info@proknx.com",
+      "website": "https://www.proknx.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Pulsar Engineering srl – THINKNX",
+      "country": "Italien",
+      "city": "Milano",
+      "zip": "20141",
+      "street": "Via L. Montegani 68",
+      "phone": "+39 02 8915 5750",
+      "email": "info@pulsareng.it",
+      "website": "www.thinknx.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C28"
+      ]
+    },
+    {
+      "name": "Rafał Stanuch P.P.H.U. AWEX Sp. z o.o.",
+      "country": "Polen",
+      "city": "Michałowice",
+      "zip": "32-091",
+      "street": "Masłomiąca, ul. Długa 39",
+      "phone": "+48 12 681 55 00",
+      "email": "export@awex.eu",
+      "website": "www.awex.eu",
+      "halls": [
+        "4.1"
+      ],
+      "stands": [
+        "4.1/C60"
+      ]
+    },
+    {
+      "name": "romutec Steuer- u. Regelsysteme GmbH",
+      "country": "Deutschland",
+      "city": "Buch a.Wald",
+      "zip": "91592",
+      "street": "Jochsberger Str. 39",
+      "phone": "+49 9867 97900",
+      "email": "info@romutec.de",
+      "website": "www.romutec.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C28"
+      ]
+    },
+    {
+      "name": "S + S Regeltechnik GmbH",
+      "country": "Deutschland",
+      "city": "Nürnberg",
+      "zip": "90411",
+      "street": "Thurn-und-Taxis-Str. 22",
+      "phone": "+49 911 519470",
+      "email": "exhibition@spluss.de",
+      "website": "www.spluss.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D30"
+      ]
+    },
+    {
+      "name": "Satel Sp. z o.o.",
+      "country": "Polen",
+      "city": "Gdansk",
+      "zip": "80-298",
+      "street": "Ul. Budowlanych 66",
+      "phone": "+48 58 320 94 00",
+      "email": "export.sales@satel.pl",
+      "website": "www.satel.pl",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A73"
+      ]
+    },
+    {
+      "name": "Sattler KunststoffWerk GmbH",
+      "country": "Deutschland",
+      "city": "Mühlheim am Main",
+      "zip": "63165",
+      "street": "Carl-Zeiss-Straße 5",
+      "phone": "+49 6108 79780",
+      "email": "info@sattlerkunststoffwerk.de",
+      "website": "www.sattlerkunststoffwerk.de",
+      "halls": [
+        "8.0"
+      ],
+      "stands": [
+        "8.0/B86"
+      ]
+    },
+    {
+      "name": "SAUTER Deutschland",
+      "country": "Deutschland",
+      "city": "Freiburg im Breisgau",
+      "zip": "79108",
+      "street": "Hans-Bunte-Str. 15",
+      "phone": "+49 761 51050",
+      "email": "sauter-cumulus@de.sauter-bc.com",
+      "website": "www.sauter-cumulus.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10D"
+      ]
+    },
+    {
+      "name": "Schneider Electric GmbH",
+      "country": "Deutschland",
+      "city": "Düsseldorf",
+      "zip": "40472",
+      "street": "EUREF-Campus 1",
+      "phone": "+49 211 73743000",
+      "email": "de-schneider-service@se.com",
+      "website": "www.se.com",
+      "halls": [
+        "11.1",
+        "GAL.1"
+      ],
+      "stands": [
+        "11.1/D56",
+        "GAL.1/A05"
+      ]
+    },
+    {
+      "name": "Schneider Electric Industries SAS",
+      "country": "Frankreich",
+      "city": "Rueil Malmaison",
+      "zip": "92500",
+      "street": "35 Rue Joseph Monier",
+      "phone": "+33 1 41 29 85 00",
+      "email": "",
+      "website": "www.se.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Seebacher GmbH",
+      "country": "Deutschland",
+      "city": "Gmund a. Tegernsee",
+      "zip": "83703",
+      "street": "Georg-Stöger-Str. 24",
+      "phone": "+49 8021 50434221",
+      "email": "j.haltmair@seebacher.de",
+      "website": "www.seebacher.de",
+      "halls": [
+        "8.0"
+      ],
+      "stands": [
+        "8.0/G31"
+      ]
+    },
+    {
+      "name": "Sentistic BV",
+      "country": "Niederlande",
+      "city": "Purmerend",
+      "zip": "1444 GN",
+      "street": "Spinnekop 2 Noord-Holland",
+      "phone": "+31 6 50237715",
+      "email": "info@sentistic.com",
+      "website": "www.sentistic.com",
+      "halls": [
+        "8.0"
+      ],
+      "stands": [
+        "8.0/H40"
+      ]
+    },
+    {
+      "name": "Siemens AG",
+      "country": "Deutschland",
+      "city": "München",
+      "zip": "80333",
+      "street": "Wittelsbacherplatz 2",
+      "phone": "",
+      "email": "",
+      "website": "https://www.siemens.com/global/en/company/fairs-events/fairs/light-building.html",
+      "halls": [
+        "11.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "11.0/B56",
+        "GAL.1/D09"
+      ]
+    },
+    {
+      "name": "Smart Systems Distribution Sàrl: Wiren Board & HELTUN",
+      "country": "Schweiz",
+      "city": "Champéry",
+      "zip": "1874",
+      "street": "Chemin des Grands-Champs 2B",
+      "phone": "",
+      "email": "sales@smartsd.ch",
+      "website": "https://smartsd.ch/",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C42"
+      ]
+    },
+    {
+      "name": "SUN SPOT INDUSTRIAL CO., LTD.",
+      "country": "Taiwan",
+      "city": "Taichung",
+      "zip": "406",
+      "street": "1st Floor No. 142 Chongde 1 Rd., Beitun Dist.",
+      "phone": "+886 4 2245 3868",
+      "email": "sales@airfairofchina.com",
+      "website": "",
+      "halls": [
+        "10.2"
+      ],
+      "stands": [
+        "10.2/B41C"
+      ]
+    },
+    {
+      "name": "Tantron Technology Co., Ltd.",
+      "country": "China",
+      "city": "Shenzhen Guangdong",
+      "zip": "518103",
+      "street": "Building S1, 93 Tangxin Road, Rentian Community, Fuha Street, Bao'An District",
+      "phone": "+86 135 7049 3162",
+      "email": "",
+      "website": "www.tantron.com.cn",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "Tap Home s.r.o.",
+      "country": "Slowakei",
+      "city": "Bratislava",
+      "zip": "831 02",
+      "street": "Odborárska 10585/21",
+      "phone": "+421 905 714 855",
+      "email": "sales@taphome.com",
+      "website": "taphome.com",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/E76"
+      ]
+    },
+    {
+      "name": "tci - Gesellschaft für technische Informatik mbH",
+      "country": "Deutschland",
+      "city": "Heuchelheim",
+      "zip": "35452",
+      "street": "Ludwig-Rinn-Straße 10-14",
+      "phone": "+49 641 962840",
+      "email": "info@tci.de",
+      "website": "www.tci.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/B93"
+      ]
+    },
+    {
+      "name": "TELETASK BV",
+      "country": "Belgien",
+      "city": "Gent",
+      "zip": "9000",
+      "street": "Ottergemsesteenweg Zuid 729",
+      "phone": "+32 9 210 45 70",
+      "email": "info@teletask.be",
+      "website": "https://teletask.be/en/",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C29"
+      ]
+    },
+    {
+      "name": "TG Tech Automation GmbH",
+      "country": "Deutschland",
+      "city": "Berlin",
+      "zip": "12489",
+      "street": "Wagner-Régeny-Straße 21",
+      "phone": "+49 30 12106410",
+      "email": "info@tgtechautomation.com",
+      "website": "www.tgtechautomation.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D70"
+      ]
+    },
+    {
+      "name": "Theben AG",
+      "country": "Deutschland",
+      "city": "Haigerloch",
+      "zip": "72401",
+      "street": "Hohenbergstr. 32",
+      "phone": "+49 7474 6920",
+      "email": "info@theben.de",
+      "website": "www.theben.de",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B50"
+      ]
+    },
+    {
+      "name": "THERMOKON Sensortechnik GmbH",
+      "country": "Deutschland",
+      "city": "Mittenaar",
+      "zip": "35756",
+      "street": "Platanenweg 1",
+      "phone": "+49 2778 69600",
+      "email": "email@thermokon.de",
+      "website": "www.thermokon.de",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/B11"
+      ]
+    },
+    {
+      "name": "Thorn Lighting Ltd",
+      "country": "Grossbritannien und Nordirland",
+      "city": "Spennymoor, Co. Durham",
+      "zip": "DL16 6HL",
+      "street": "Durhamgate",
+      "phone": "+44 1388 420042",
+      "email": "info@thornlighting.com",
+      "website": "www.thornlighting.com",
+      "halls": [
+        "FOR.0"
+      ],
+      "stands": [
+        "FOR.0/A10"
+      ]
+    },
+    {
+      "name": "Tridium Europe Ltd.",
+      "country": "Grossbritannien und Nordirland",
+      "city": "Coolham, West Sussex",
+      "zip": "RH13 8GR",
+      "street": "1 The Grainstore, Brooks Green Road",
+      "phone": "+44 1403 740290",
+      "email": "ordersemea@tridium.com",
+      "website": "www.tridium.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/D10J"
+      ]
+    },
+    {
+      "name": "Tridonic GmbH & Co. KG",
+      "country": "Österreich",
+      "city": "Dornbirn",
+      "zip": "6850",
+      "street": "Färbergasse 15",
+      "phone": "+43 5572 39574",
+      "email": "info@tridonic.com",
+      "website": "www.tridonic.com",
+      "halls": [
+        "FOR.0"
+      ],
+      "stands": [
+        "FOR.0/A10"
+      ]
+    },
+    {
+      "name": "VECTIS Switch",
+      "country": "Polen",
+      "city": "Wroclaw",
+      "zip": "50-506",
+      "street": "Ul. Piekna 74",
+      "phone": "+420 776 187 084",
+      "email": "patrik.bielek@isdvectis.pl",
+      "website": "https://www.isdvectis.pl/",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C03"
+      ]
+    },
+    {
+      "name": "VIMAR S.p.A.",
+      "country": "Italien",
+      "city": "Marostica",
+      "zip": "36063",
+      "street": "Viale Vicenza 14",
+      "phone": "+39 0424 488747",
+      "email": "vimar@vimar.com",
+      "website": "https://www.vimar.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C72"
+      ]
+    },
+    {
+      "name": "WAGO GmbH & Co. KG",
+      "country": "Deutschland",
+      "city": "Minden",
+      "zip": "32423",
+      "street": "Hansastr. 27",
+      "phone": "+49 571 8870",
+      "email": "info.de@wago.com",
+      "website": "www.wago.com",
+      "halls": [
+        "8.0",
+        "11.0",
+        "GAL.1"
+      ],
+      "stands": [
+        "8.0/B30",
+        "11.0/D30",
+        "GAL.1/C05"
+      ]
+    },
+    {
+      "name": "WAREMA Renkhoff SE",
+      "country": "Deutschland",
+      "city": "Marktheidenfeld",
+      "zip": "97828",
+      "street": "Hans-Wilhelm-Renkhoff-Str. 2",
+      "phone": "",
+      "email": "info@warema.de",
+      "website": "www.warema.de",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B40"
+      ]
+    },
+    {
+      "name": "Weinzierl Engineering GmbH",
+      "country": "Deutschland",
+      "city": "Burgkirchen a.d.Alz",
+      "zip": "84508",
+      "street": "Achatz 3",
+      "phone": "+49 8677 916360",
+      "email": "info@weinzierl.de",
+      "website": "www.weinzierl.de",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D16"
+      ]
+    },
+    {
+      "name": "WENZHOU BAODE ELECTRIC CO., LTD.",
+      "country": "China",
+      "city": "Wenzhou Zhejiang",
+      "zip": "325025",
+      "street": "No. 188 Second Road, Binhai Sector, Wenzhou Economic Development Zone",
+      "phone": "+86 577 8655 0866",
+      "email": "bestest@sunnybell.com.cn",
+      "website": "www.sunnybell.com.cn",
+      "halls": [
+        "10.3"
+      ],
+      "stands": [
+        "10.3/C51C"
+      ]
+    },
+    {
+      "name": "Woertz AG",
+      "country": "Schweiz",
+      "city": "Muttenz",
+      "zip": "4132",
+      "street": "Hofackerstrasse 47",
+      "phone": "+41 61 466 33 33",
+      "email": "info@woertz.ch",
+      "website": "www.woertz.ch",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/C21"
+      ]
+    },
+    {
+      "name": "WSCAD GmbH",
+      "country": "Deutschland",
+      "city": "Bergkirchen",
+      "zip": "85232",
+      "street": "Dieselstr. 4",
+      "phone": "+49 8131 36270",
+      "email": "info@wscad.com",
+      "website": "www.wscad.com",
+      "halls": [
+        "11.0"
+      ],
+      "stands": [
+        "11.0/A36"
+      ]
+    },
+    {
+      "name": "Wuhan Citron Intelligent Technology Co., Ltd.",
+      "country": "China",
+      "city": "Wuhan, Hubei",
+      "zip": "430000",
+      "street": "21st Floor, Chufeng Building, Greenland Heping Avenue No. 750, Wuchang District",
+      "phone": "+86 27 8886 1601",
+      "email": "charles@citron-iot.com",
+      "website": "https://www.citron-iot.cn/",
+      "halls": [
+        "12.0"
+      ],
+      "stands": [
+        "12.0/B91"
+      ]
+    },
+    {
+      "name": "WYGWAM, a division of Niko",
+      "country": "Belgien",
+      "city": "Antwerp",
+      "zip": "2018",
+      "street": "Desguinlei 100 bus 7",
+      "phone": "+32 3 778 90 00",
+      "email": "",
+      "website": "www.niko.eu/wygwam",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/D89"
+      ]
+    },
+    {
+      "name": "Zamel Sp. z o.o.",
+      "country": "Polen",
+      "city": "Pszczyna",
+      "zip": "43-200",
+      "street": "ul. Zielona 27",
+      "phone": "+48 32 210 46 65",
+      "email": "paulina.ograbek@zamel.pl",
+      "website": "www.zamel.com",
+      "halls": [
+        "9.0"
+      ],
+      "stands": [
+        "9.0/A21"
+      ]
+    },
+    {
+      "name": "Zennio Avance y Tecnología S.L.",
+      "country": "Spanien",
+      "city": "Toledo",
+      "zip": "45007",
+      "street": "C/ Río Jarama 132, Nave P 8.11",
+      "phone": "+34 925 23 20 02",
+      "email": "info@zennio.com",
+      "website": "www.zennio.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/A10",
+        "11.1/B06"
+      ]
+    },
+    {
+      "name": "ZF Friedrichshafen AG",
+      "country": "Deutschland",
+      "city": "Friedrichshafen",
+      "zip": "88046",
+      "street": "Löwentaler Straße 20",
+      "phone": "+49 7541 770",
+      "email": "switches-sensors@zf.com",
+      "website": "https://switches-sensors.zf.com/",
+      "halls": [
+        "12.1"
+      ],
+      "stands": [
+        "12.1/A11"
+      ]
+    },
+    {
+      "name": "ZIBIS Inc.",
+      "country": "Korea, Republik (Süd)",
+      "city": "Bundang-gu, Seongnam-si",
+      "zip": "13493",
+      "street": "240 Pangyoyeok-ro, A-dong 601, 602, 603 Samhwan Hi-Pex A-dong, Sampyeong-dong",
+      "phone": "+82 10-7216-6750",
+      "email": "sjy0213@zibis.co.kr",
+      "website": "www.zibis.co.kr",
+      "halls": [
+        "4.1"
+      ],
+      "stands": [
+        "4.1/J31C"
+      ]
+    },
+    {
+      "name": "Zumtobel Lighting GmbH",
+      "country": "Österreich",
+      "city": "Dornbirn",
+      "zip": "6850",
+      "street": "Schweizer Strasse 30",
+      "phone": "+43 5572 3900",
+      "email": "info@zumtobel.info",
+      "website": "www.zumtobel.com",
+      "halls": [
+        "FOR.0"
+      ],
+      "stands": [
+        "FOR.0/A10"
+      ]
+    },
+    {
+      "name": "Zykronix, Inc.",
+      "country": "Vereinigte Staaten",
+      "city": "Denver Colorado",
+      "zip": "80203",
+      "street": "900 N Pennsylvania Street Suite 100",
+      "phone": "+1 303-799-4944",
+      "email": "neda.kanani@zykronix.com",
+      "website": "www.zykronix.com",
+      "halls": [
+        "11.1"
+      ],
+      "stands": [
+        "11.1/C21"
+      ]
+    }
+  ]
+}

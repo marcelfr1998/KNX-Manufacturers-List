@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "total_companies": 147,
+    "source": "Light + Building 2026 Frankfurt - Haus- und Gebäudeautomation",
+    "classification_date": "2026-03-25",
+    "classification_framework": "Based on portfolio offerings and technology focus"
+  },
+  "categories": {
+    "KNX Full System Provider": {
+      "count": 29,
+      "description": "Complete KNX ecosystem providers offering Actuators, Sensors, and System Devices together",
+      "companies": [
+        "Albrecht Jung GmbH & Co. KG",
+        "AVE S.p.A.",
+        "Basalte",
+        "Blumotix S.r.l.",
+        "DIVUS GmbH",
+        "Eelectron Spa",
+        "Ekinex S.p.A.",
+        "ELTAKO GmbH",
+        "Elsner Elektronik GmbH",
+        "Gira Giersiepen GmbH & Co. KG",
+        "Hager Vertriebsgesellschaft mbH & Co. KG",
+        "ILEVIA S.r.l.",
+        "Insta GmbH",
+        "Legrand GmbH",
+        "Linergy S.r.l.",
+        "Lingg & Janke OHG",
+        "LOY TEC electronics GmbH",
+        "MDT technologies GmbH",
+        "ProKNX SAS",
+        "Pulsar Engineering srl – THINKNX",
+        "Schneider Electric GmbH",
+        "Schneider Electric Industries SAS",
+        "Siemens AG",
+        "TELETASK BV",
+        "Theben AG",
+        "VIMAR S.p.A.",
+        "Weinzierl Engineering GmbH",
+        "Zamel Sp. z o.o.",
+        "Zennio Avance y Tecnología S.L."
+      ]
+    },
+    "KNX Specialists": {
+      "count": 27,
+      "description": "Focused KNX providers specializing in specific segments (Sensors, Actuators, Software, or Controllers)",
+      "companies": [
+        "1Home Solutions GmbH",
+        "ABB AG Busch-Jaeger",
+        "ABN GmbH",
+        "ARCUS Electronic Design Services GmbH",
+        "Avelon Deutschland GmbH",
+        "B.E.G. Brück Electronic GmbH",
+        "CONTROLtronic GmbH",
+        "EnOcean GmbH",
+        "Grässlin Zeitschalttechnik GmbH",
+        "HOSCH Gebäudeautomation Neue Systeme GmbH",
+        "ICONAG - Leittechnik GmbH",
+        "ise Individuelle Software und Elektronik GmbH",
+        "ISSENDORFF KG",
+        "IT Gesellschaft für Informationstechnik mbH",
+        "Jola Spezialschalter GmbH & Co. KG",
+        "logiccloud AG",
+        "MBS GmbH",
+        "NETxAutomation Software GmbH",
+        "PEAKnx GmbH",
+        "Perinet GmbH",
+        "romutec Steuer- u. Regelsysteme GmbH",
+        "S + S Regeltechnik GmbH",
+        "tci - Gesellschaft für technische Informatik mbH",
+        "THERMOKON Sensortechnik GmbH",
+        "TG Tech Automation GmbH",
+        "MCLIMATE AD",
+        "Rafał Stanuch P.P.H.U. AWEX Sp. z o.o."
+      ]
+    },
+    "Large Corporates with Building Automation": {
+      "count": 18,
+      "description": "Large multi-business corporations with comprehensive integrated building automation platforms",
+      "companies": [
+        "ABB AG STOTZ-KONTAKT",
+        "Beckhoff Automation GmbH & Co. KG",
+        "Crestron Europe BV",
+        "Danfoss GmbH Geschäftsbereiche Climate Solutions und Drives",
+        "GEZE GmbH",
+        "Helios Ventilatoren GmbH + Co. KG",
+        "Hugo Müller GmbH & Co KG",
+        "Janitza electronics GmbH",
+        "Priva Building Intelligence GmbH",
+        "Phoenix Contact GmbH & Co. KG",
+        "SAUTER Deutschland",
+        "Thorn Lighting Ltd",
+        "Tridium Europe Ltd.",
+        "Tridonic GmbH & Co. KG",
+        "WAGO GmbH & Co. KG",
+        "WAREMA Renkhoff SE",
+        "ZF Friedrichshafen AG",
+        "Zumtobel Lighting GmbH"
+      ]
+    },
+    "Proprietary / Other System Providers": {
+      "count": 44,
+      "description": "Companies using alternative protocols (Zigbee, Z-Wave, Matter, Modbus, Thread, proprietary systems)",
+      "companies": [
+        "Ajax Systems",
+        "Acolyte",
+        "Aqara LLC (Lumi United Technology Co., Ltd)",
+        "AIRZONE",
+        "Aqua-Scope Technologies OU",
+        "AYPRO Technology",
+        "bGrid B.V.",
+        "Can'nX",
+        "Cascoda Ltd.",
+        "Changxing Smart Technology (Shenzhen) Co., Ltd.",
+        "Citygrow Energy Systems Limited",
+        "ComfortClick d.o.o.",
+        "Control4",
+        "Core Bina Otomasyon Teknolojileri Sanayi ve Ticaret Limited Sirketi",
+        "DEUTA Controls GmbH",
+        "Dobnel",
+        "EAE Technology",
+        "EmCom Technology Inc.",
+        "Enervon Teknoloji Elektronik Sanayi Ticaret Anonim Sirketi",
+        "eQ-3 AG",
+        "evon GmbH",
+        "FRITZ!",
+        "Hangzhou BroadLink Technology Co., Ltd.",
+        "Guangzhou MCOHome Technology Co., Ltd.",
+        "Guangzhou SeaWin Electrical Technologies Co., Ltd.",
+        "GST Elektronik A.S. (Inohom)",
+        "HMS Industrial Networks SLU",
+        "immersight GmbH",
+        "IPAS GmbH",
+        "Jyh Eng Technology Co., Ltd.",
+        "Lux Tech Teknoloji Sanayi Ticaret Limited Sirketi",
+        "MIDAM a.s.",
+        "NodOn SAS",
+        "Optimus Solutions Teknoloji Uretim Sanayi Ticaret Anonim Sirketi",
+        "Prima sistemi d.o.o.",
+        "Satel Sp. z o.o.",
+        "Smart Systems Distribution Sàrl: Wiren Board & HELTUN",
+        "Tap Home s.r.o.",
+        "Tantron Technology Co., Ltd.",
+        "Wuhan Citron Intelligent Technology Co., Ltd.",
+        "WYGWAM, a division of Niko",
+        "Zykronix, Inc.",
+        "Flextron AG",
+        "onework GmbH"
+      ]
+    },
+    "Switch and Socket Manufacturers with BA": {
+      "count": 3,
+      "description": "Manufacturers focusing on switches, sockets, and electrical outlets with building automation integration",
+      "companies": [
+        "Günther Spelsberg GmbH + Co. KG",
+        "VECTIS Switch",
+        "Allorado BV"
+      ]
+    },
+    "Additional Categories": {
+      "count": 28,
+      "subcategories": {
+        "Component & Infrastructure Providers": {
+          "description": "Passive components, chipsets, semiconductors, power supplies, cabling, enclosures",
+          "count": 7,
+          "companies": [
+            "MEAN WELL Europe N.V.",
+            "METZ CONNECT GmbH",
+            "Nordic Semiconductor ASA",
+            "NXP Semiconductors Germany GmbH",
+            "Polymer Optics Ltd",
+            "Sattler KunststoffWerk GmbH",
+            "AKUBELA CO., LTD."
+          ]
+        },
+        "Specialized HVAC / Climate Control": {
+          "description": "HVAC, ventilation, heating, and climate control systems with automation",
+          "count": 4,
+          "companies": [
+            "GRUNDFOS GmbH",
+            "green2heat Vertriebsgesellschaft für Flächenheizsysteme mbH",
+            "HERMOS AG",
+            "Enertex Bayern GmbH"
+          ]
+        },
+        "Standards & Interest Groups": {
+          "description": "Non-profit organizations managing technical standards and industry coordination",
+          "count": 2,
+          "companies": [
+            "KNX Association cvba",
+            "KNX Deutschland e.V."
+          ]
+        },
+        "Test & Measurement Equipment": {
+          "description": "Testing, measurement, and commissioning tools for building automation systems",
+          "count": 2,
+          "companies": [
+            "LST-Deutschland GmbH",
+            "Seebacher GmbH"
+          ]
+        },
+        "Software & Engineering Services": {
+          "description": "CAD tools, engineering software, and multiprotocol system planning",
+          "count": 1,
+          "companies": [
+            "WSCAD GmbH"
+          ]
+        },
+        "Door & Access Control": {
+          "description": "Door control, locks, and access systems with automation",
+          "count": 1,
+          "companies": [
+            "ASSA ABLOY Sicherheitstechnik GmbH"
+          ]
+        },
+        "UPS & Backup Power": {
+          "description": "Uninterruptible power supply and backup systems",
+          "count": 1,
+          "companies": [
+            "Battery-Kutter GmbH & Co. KG"
+          ]
+        },
+        "Energy Management & Smart Grid": {
+          "description": "Smart metering, energy management, and grid services",
+          "count": 1,
+          "companies": [
+            "Sentistic BV"
+          ]
+        },
+        "Outdoor & Industrial Automation": {
+          "description": "Outdoor and industrial-grade building automation systems",
+          "count": 1,
+          "companies": [
+            "SUN SPOT INDUSTRIAL CO., LTD."
+          ]
+        },
+        "AI & Smart Building Intelligence": {
+          "description": "AI-powered analytics and smart building management",
+          "count": 1,
+          "companies": [
+            "Atios AG"
+          ]
+        },
+        "Wireless Sensor Networks": {
+          "description": "Wireless sensor node and network infrastructure",
+          "count": 1,
+          "companies": [
+            "ZIBIS Inc."
+          ]
+        },
+        "Outdoor/Industrial Lighting Control": {
+          "description": "Outdoor and industrial lighting with integrated controls",
+          "count": 1,
+          "companies": [
+            "IDDERO"
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "main_categories": 5,
+    "main_categories_breakdown": {
+      "KNX Full System Provider": 29,
+      "KNX Specialists": 27,
+      "Large Corporates with Building Automation": 18,
+      "Proprietary / Other System Providers": 44,
+      "Switch and Socket Manufacturers": 3
+    },
+    "specialized_categories": 12,
+    "total_main_categories": 119,
+    "total_specialized_categories": 28,
+    "total_companies_classified": 147
+  }
+}
